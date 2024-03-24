@@ -27,12 +27,13 @@ U SRS-u se referenciraju sljedeći dokumenti, web stranice, standardi i druge sp
 U daljnjem dokumentu će se nalaziti općeniti opis softverskog rješenja te će biti opisana sama perspektiva proizvoda I koje funkcije proizvod sadrži. Također će biti opisane karakteristike korisnika, ograničenja, pretpostavke I ovisnosti te ostalo.
 # 2. Općeniti opis
 ## 2.1. Perspektiva proizvoda
-Softversko rješenje "eBus" predstavlja integralni dio infrastrukture Gradskih autobusa Varaždin, čime postaje ključni podsustav u širem kontekstu prijevoznog sustava grada. Nije potpuno neovisno i samostalno, već je integrirano s većim sustavom javnog prijevoza.U odnosu na cjelokupni sustav javnog prijevoza, zahtjevi "eBus" softverskog rješenja moraju biti u skladu s općim zahtjevima i ciljevima prijevoznog sustava. To uključuje osiguravanje točnog voznog reda, precizne lokacije vozila u stvarnom vremenu te pružanje informacija putnicima o raspoloživim linijama i stanicama. Kao vanjski sustavi i softveri koji će biti korišteni u "eBus" rješenju, možemo navesti:
+Softversko rješenje "eBus" predstavlja integralni dio infrastrukture Gradskih autobusa Varaždin, čime postaje ključni podsustav u širem kontekstu prijevoznog sustava grada. Nije potpuno neovisno i samostalno, već je integrirano s većim sustavom javnog prijevoza. U odnosu na cjelokupni sustav javnog prijevoza, zahtjevi "eBus" softverskog rješenja moraju biti u skladu s općim zahtjevima i ciljevima prijevoznog sustava. To uključuje osiguravanje točnog voznog reda, precizne lokacije vozila u stvarnom vremenu te pružanje informacija putnicima o raspoloživim linijama i stanicama. Kao vanjski sustavi i softveri koji će biti korišteni u "eBus" rješenju, možemo navesti:
 1. Baza podataka: Koristit će se za pohranu informacija o voznom parku, linijama, voznom redu i ostalim relevantnim podacima.
 2. Operacijski sustav: Softversko rješenje će biti implementirano na odgovarajućem operativnom sustavu, npr. Windows, Linux ili iOS.
 3. Web servisi i API-ji: Mogu se koristiti za dobivanje aktualnih informacija o prometu, vremenskim uvjetima ili drugim relevantnim podacima.
 4. Čitači karata: Ako se koriste, zahtijevat će sučelje s "eBus" softverom za provjeru valjanosti karata putnika. 
 U slučaju da softversko rješenje direktno koristi hardver i komunikacijske tehnologije, sučelje s njima bit će definirano prema potrebama sustava. Primjerice, ako se koristi GPS tehnologija za lociranje vozila, sučelje će uključivati specifikacije o komunikacijskim protokolima, formatu razmjene podataka i sl. 
+
 Jasno definirana sučelja između "eBus" softverskog rješenja i ostalih povezanih sustava ključna su za integraciju i funkcionalnost cjelokupnog prijevoznog sustava.
 ## 2.2. Funkcije proizvoda
 Glavne funkcije koje softversko rješenje "eBus" treba sadržavati su:
@@ -51,6 +52,7 @@ Softversko rješenje "eBus" će koristiti različite grupe korisnika, od kojih s
 2. Zaposlenici u upravi: Upravno osoblje je odgovorno za upravljanje vozilima, vozilima linijama i vozni redom te za generiranje izvještaja. Obično imaju srednje ili više obrazovanje, a njihova računalna pismenost je obično visoka. Koriste softver za definiranje i upravljanje operativnim aspektima poslovanja tvrtke.
 3. Putnici: Putnici su krajnji korisnici softverskog rješenja koji koriste usluge gradskog autobusnog prijevoza. Njihova računalna pismenost i tehnička spretnost mogu varirati, ali se očekuje da većina korisnika ima osnovno znanje o korištenju mobilnih aplikacija i interneta. Koriste softver za pristup informacijama o voznim linijama, voznim redovima, kupovinu karata i praćenje lokacije autobusa u stvarnom vremenu.
 4. Administratori sustava: Administratori su odgovorni za održavanje i administraciju softverskog rješenja "eBus". Obično imaju napredno tehničko znanje i iskustvo u administraciji softverskih sustava. Koriste softver za upravljanje korisničkim računima, sigurnosnim postavkama i održavanje sustava.
+
 Karakteristike korisnika se razlikuju prema razini obrazovanja, tehničke pismenosti, iskustva u korištenju računala te razini pristupa i ovlasti unutar softverskog rješenja. Očekuje se da će vozači koristiti softver svakodnevno, dok će ostale grupe korisnika koristiti softver prema svojim potrebama i zadacima.
 ## 2.4. Ograničenja
 Pri razvoju softverskog rješenja "eBus" postoje različita ograničenja koja mogu utjecati na njegov razvoj i funkcionalnost. Neka od tih ograničenja uključuju:
