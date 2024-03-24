@@ -157,4 +157,7 @@ Svi zahtjevi realizirani u inicijalnoj verziji: U ovoj situaciji, sve funkcional
 Software će koristiti korporativni stil koji će biti dizajniran u skladu s korporativnim identitetom tvrtke, koristeći formalan I profesionalan stil dizajna. Definirana paleta boja će biti u  bojama Brenda tvrtke te će sučelje biti jednostavno I intuitivno za korisnike s jasnim navigacijskim uputama.
 ## 4.2. Sigurnost i privatnost
 U specifikaciji zahtjeva, zahtjevi povezani s sigurnošću i privatnošću podataka su ključni kako bi se osiguralo da softver pruža adekvatnu zaštitu korisničkih podataka i pridržava se relevantnih zakonskih i regulatornih zahtjeva. Evo nekoliko primjera takvih zahtjeva:
-1. Zahtjevi za enkripciju podataka:
+1. Zahtjevi za enkripciju podataka: Zahtjev da se osjetljivi korisnički podaci enkriptiraju prilikom prijenosa preko mreže ili pohrane na poslužiteljima radi zaštite od neovlaštenog pristupa.
+2. Zahtjevi za autentikaciju i autorizaciju: Osiguravanje da korisnici moraju proći autentikaciju kako bi pristupili svojim računima, te definiranje jasnih pravila i pristupnih razina za kontrolu pristupa podacima.
+3. Usklađenost s pravnim okvirom: Zahtjev da softver bude u skladu s relevantnim zakonima i propisima koji se odnose na privatnost podataka, kao što su Opća uredba o zaštiti podataka ili drugi lokalni propisi.
+4. Pravila zaštite privatnosti: Definiranje pravila i postupaka za zaštitu privatnosti korisnika, uključujući pravilno rukovanje osobnim podacima, ograničavanje pristupa podacima samo ovlaštenim osobama i osiguravanje transparentnosti u vezi s korištenjem podataka.
