@@ -59,6 +59,7 @@ Pri razvoju softverskog rješenja "eBus" postoje različita ograničenja koja mo
 3. Prilagodba drugim sustavima: Potrebno je uzeti u obzir prilagodbu softverskog rješenja s postojećim sustavima, uključujući interakciju s postojećim infrastrukturnim i informacijskim sustavima.
 4. Sigurnosna kritičnost aplikacije: Budući da softversko rješenje uključuje praćenje i upravljanje vozilima u stvarnom vremenu, potrebno je osigurati visoku razinu sigurnosti kako bi se spriječile potencijalne prijetnje i zlouporabe.
 5. Zahtjevi za pouzdanošću: Softversko rješenje mora biti izgrađeno s visokim standardima pouzdanosti kako bi osiguralo stabilnost i funkcionalnost u svim uvjetima. To može uključivati korištenje određenih pristupa, alata, praksi i standarda u programiranju, modeliranju i testiranju softverskog rješenja.
+
 Svako od ovih ograničenja zahtijeva pažljivo planiranje i implementaciju tijekom razvojnog procesa kako bi se osiguralo usklađivanje s zahtjevima, sigurnost, pouzdanost i funkcionalnost softverskog rješenja.
 
 
