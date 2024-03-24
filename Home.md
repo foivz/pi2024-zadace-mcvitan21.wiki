@@ -60,8 +60,8 @@ Pri razvoju softverskog rješenja "eBus" postoje različita ograničenja koja mo
 1. Zakonske regulative: Softversko rješenje mora biti usklađeno s relevantnim zakonima i regulativama, kao što su GDPR odredbe o zaštiti osobnih podataka, fiskalizacija za prodaju karata te opća sigurnosna pravila za obradu osjetljivih informacija.
 2. Hardverska ograničenja: Razvoj softvera mora uzeti u obzir ograničenja hardvera na kojem će se izvršavati, uključujući kapacitet baterije, memoriju, procesor i mogućnosti povezivanja.
 3. Prilagodba drugim sustavima: Potrebno je uzeti u obzir prilagodbu softverskog rješenja s postojećim sustavima, uključujući interakciju s postojećim infrastrukturnim i informacijskim sustavima.
-4. Sigurnosna kritičnost aplikacije: Budući da softversko rješenje uključuje praćenje i upravljanje vozilima u stvarnom vremenu, potrebno je osigurati visoku razinu sigurnosti kako bi se spriječile potencijalne prijetnje i zlouporabe.
-5. Zahtjevi za pouzdanošću: Softversko rješenje mora biti izgrađeno s visokim standardima pouzdanosti kako bi osiguralo stabilnost i funkcionalnost u svim uvjetima. To može uključivati korištenje određenih pristupa, alata, praksi i standarda u programiranju, modeliranju i testiranju softverskog rješenja.
+4. Sigurnost aplikacije: Budući da softversko rješenje uključuje praćenje i upravljanje vozilima u stvarnom vremenu, potrebno je osigurati visoku razinu sigurnosti kako bi se spriječile potencijalne prijetnje i zlouporabe.
+5. Zahtjevi za pouzdanost: Softversko rješenje mora biti izgrađeno s visokim standardima pouzdanosti kako bi osiguralo stabilnost i funkcionalnost u svim uvjetima. To može uključivati korištenje određenih pristupa, alata, praksi i standarda u programiranju, modeliranju i testiranju softverskog rješenja.
 
 Svako od ovih ograničenja zahtijeva pažljivo planiranje i implementaciju tijekom razvojnog procesa kako bi se osiguralo usklađivanje s zahtjevima, sigurnost, pouzdanost i funkcionalnost softverskog rješenja.
 ## 2.5. Pretpostavke i ovisnosti
@@ -75,7 +75,7 @@ Pri razvoju softverskog rješenja "eBus", postoje određene pretpostavke i otvor
 Ove pretpostavke i ovisnosti treba pratiti tijekom razvoja softverskog rješenja kako bi se moguće promjene ili zahtjevi pravovremeno identificirali i obradili.
 ## 2.6. Ostalo
 Osim prethodno navedenih dijelova, postoje i drugi bitni aspekti problemske domene i budućeg softverskog rješenja koji mogu biti važni, a nisu detaljno opisani u prethodnim dijelovima dokumenta. Neki od tih aspekata uključuju:
-1. Korisničko iskustvo (UX): Važno je osigurati intuitivno i korisnički prihvatljivo sučelje za sve korisničke grupe, uz naglasak na jednostavnosti korištenja i efikasnosti.
+1. Korisničko iskustvo: Važno je osigurati intuitivno i korisnički prihvatljivo sučelje za sve korisničke grupe, uz naglasak na jednostavnosti korištenja i efikasnosti.
 2. Održivost i skalabilnost: Potrebno je razmotriti održivost softverskog rješenja u smislu mogućnosti nadogradnje, popravaka i skalabilnosti kako bi se omogućilo prilagođavanje budućim zahtjevima i rastu korisnika.
 3. Sigurnost podataka: Zaštita osobnih podataka putnika, financijskih transakcija i drugih osjetljivih informacija ključna je za povjerenje korisnika i usklađivanje s relevantnim zakonima i propisima.
 4. Podrška i održavanje: Planiranje post-deployment podrške, uključujući mogućnost nadogradnji, rješavanje problema i korisničku podršku, važno je za dugoročnu uspješnost softverskog rješenja.
