@@ -149,16 +149,12 @@ Način provjere | Korisnik s administratorskim ovlastima može uspješno dodati 
 Prioritet | 2
 Izvor/Porijeklo | Administratorski zahtjev kako bi se osiguralo ažuriranje i prilagodba voznih redova.
 
+## 3.1. Dinamika realizacije zahtjeva
+Svi zahtjevi realizirani u inicijalnoj verziji: U ovoj situaciji, sve funkcionalnosti koje su opisane u specifikaciji zahtjeva bit će implementirane u prvoj verziji softvera. To znači da će softver biti isporučen sa svim funkcijama koje su bile definirane kao prioritetne i bitne za funkcionalnost proizvoda.
 
-
-
-
-
-
-
-
-
-
-
-
-
+# 4. Nefunkcionalni zahtjevi
+## 4.1. Izgled softvera
+Software će koristiti korporativni stil koji će biti dizajniran u skladu s korporativnim identitetom tvrtke, koristeći formalan I profesionalan stil dizajna. Definirana paleta boja će biti u  bojama Brenda tvrtke te će sučelje biti jednostavno I intuitivno za korisnike s jasnim navigacijskim uputama.
+## 4.2. Sigurnost i privatnost
+U specifikaciji zahtjeva, zahtjevi povezani s sigurnošću i privatnošću podataka su ključni kako bi se osiguralo da softver pruža adekvatnu zaštitu korisničkih podataka i pridržava se relevantnih zakonskih i regulatornih zahtjeva. Evo nekoliko primjera takvih zahtjeva:
+1. Zahtjevi za enkripciju podataka:
