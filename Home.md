@@ -45,6 +45,7 @@ Glavne funkcije koje softversko rješenje "eBus" treba sadržavati su:
 * Definiranje autobusnih stanica
 * Definiranje voznih linija
 * Definiranje voznog reda
+
 Ove funkcije omogućuju temeljne operacije za upravljanje i korištenje gradskim autobusnim prijevozom te zadovoljavaju osnovne potrebe putnika i tvrtke Gradski autobusi Varaždin.
 ## 2.3. Karakteristike korisnika
 Softversko rješenje "eBus" će koristiti različite grupe korisnika, od kojih svaka ima svoje specifične karakteristike i potrebe. Identificirane grupe korisnika uključuju:
