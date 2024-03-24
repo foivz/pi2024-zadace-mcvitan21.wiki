@@ -64,10 +64,24 @@ Pri razvoju softverskog rješenja "eBus" postoje različita ograničenja koja mo
 5. Zahtjevi za pouzdanošću: Softversko rješenje mora biti izgrađeno s visokim standardima pouzdanosti kako bi osiguralo stabilnost i funkcionalnost u svim uvjetima. To može uključivati korištenje određenih pristupa, alata, praksi i standarda u programiranju, modeliranju i testiranju softverskog rješenja.
 
 Svako od ovih ograničenja zahtijeva pažljivo planiranje i implementaciju tijekom razvojnog procesa kako bi se osiguralo usklađivanje s zahtjevima, sigurnost, pouzdanost i funkcionalnost softverskog rješenja.
+## 2.5. Pretpostavke i ovisnosti
+Pri razvoju softverskog rješenja "eBus", postoje određene pretpostavke i otvorena pitanja koja mogu utjecati na zahtjeve navedene u ovom dokumentu. Neke od tih pretpostavki i ovisnosti uključuju:
+1. Promjene zakonske regulative: Mogućnost promjena zakonskih propisa, poput novih pravila o zaštiti podataka ili promjena u propisima o javnom prijevozu, može zahtijevati modifikacije definiranih zahtjeva.
+2. Nova verzija vanjskog API-ja: Ako se softversko rješenje oslanja na vanjske servise ili API-je, izlazak nove verzije tih API-ja može zahtijevati prilagodbe ili nadogradnje softverskog rješenja kako bi ostalo kompatibilno i funkcionalno
+3. Tehnološke promjene: Napredak tehnologije ili izlazak novih verzija operativnih sustava, programskih jezika ili razvojnih okvira može utjecati na zahtjeve i funkcionalnosti softverskog rješenja.
+4. Promjene u poslovnom okruženju: Promjene u poslovnom okruženju, kao što su promjene u strategiji tvrtke ili konkurentna ponuda na tržištu, mogu zahtijevati prilagodbe u zahtjevima softverskog rješenja.
+5. Raspoloživost resursa: Ovisnost o vanjskim resursima, poput dostupnosti određenih tehnologija ili usluga, može utjecati na implementaciju i funkcionalnost softverskog rješenja.
 
+Ove pretpostavke i ovisnosti treba pratiti tijekom razvoja softverskog rješenja kako bi se moguće promjene ili zahtjevi pravovremeno identificirali i obradili.
+## 2.6. Ostalo
+Osim prethodno navedenih dijelova, postoje i drugi bitni aspekti problemske domene i budućeg softverskog rješenja koji mogu biti važni, a nisu detaljno opisani u prethodnim dijelovima dokumenta. Neki od tih aspekata uključuju:
+1. Korisničko iskustvo (UX): Važno je osigurati intuitivno i korisnički prihvatljivo sučelje za sve korisničke grupe, uz naglasak na jednostavnosti korištenja i efikasnosti.
+2. Održivost i skalabilnost: Potrebno je razmotriti održivost softverskog rješenja u smislu mogućnosti nadogradnje, popravaka i skalabilnosti kako bi se omogućilo prilagođavanje budućim zahtjevima i rastu korisnika.
+3. Sigurnost podataka: Zaštita osobnih podataka putnika, financijskih transakcija i drugih osjetljivih informacija ključna je za povjerenje korisnika i usklađivanje s relevantnim zakonima i propisima.
+4. Podrška i održavanje: Planiranje post-deployment podrške, uključujući mogućnost nadogradnji, rješavanje problema i korisničku podršku, važno je za dugoročnu uspješnost softverskog rješenja.
+5. Testiranje: Osiguravanje visoke kvalitete softvera kroz temeljito testiranje svih funkcionalnosti i scenarija korištenja ključno je za izbjegavanje grešaka i nedostataka u proizvodnji.
 
-
-
+Ovi aspekti su važni za uspješan razvoj, implementaciju i održavanje softverskog rješenja te ih je stoga potrebno uzeti u obzir tijekom cijelog procesa razvoja.
 
 
 
