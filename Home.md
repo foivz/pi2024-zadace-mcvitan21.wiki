@@ -91,14 +91,72 @@ Zahtjev | Sustav će omogućiti prikaz svih autobusnih linija I njihovih voznih 
 Obrazloženje | Ovaj zahtjev je potreban kako bi putnici imali pristup informacijama o dostupnim autobusnim linijama I voznim redovima, što će im olakšati planiranje putovanja I poboljšati korisničko iskustvo.
 Način provjere | Korisnik može pregledati sve autobusne linije i vožnje na korisničkom sučelju, pri ćemu će biti prikazane sve dostupne linije I pripadajući vozni redovi.
 Prioritet | 1
-Izvor/Porijeklo | Korisnički zahtjev
+Izvor/Porijeklo | Korisnički zahtjev.
 
-Identifikator | -
+Identifikator | FZ-2
 -|-
+Zahtjev | Sustav će omogućiti vozačima unos informacija o polasku I dolasku na autobusnim stanicama putem mobilne aplikacije.
+Obrazloženje | Ovaj zahtjev je ključan kako bi vozači mogli ažurirati informacije o polascima I dolascima na stanicama u stvarnom vremenu, što će osigurati točnost voznog reda I informacije za putnike.
+Način provjere | Vozač može uspješno unjeti informacije o polasku I dolasku na određenu autobusnu stanicu putem mobilne aplikacije, pri čemu će unesene informacije biti vidljive na korisničkom sučelju.
+Prioritet | 1
+Izvor/Porijeklo | Zahtjev je iz analize potreba vozača i zahtjeva naručitelja.
+
+Identifikator | FZ-3
+-|-
+Zahtjev | Sustav će omogućiti administratorima generiranje izvještaja o broju putnika koji su koristili određenu autobusnu liniju tijekom određenog razdoblja.
+Obrazloženje | Ovaj zahtjev je bitan za praćenje iskorištenosti autobusnih linija I planiranje optimizacija u slučaju potrebe. Izvještaji će omogućiti administratorima uvid u prometnost pojedinih linja te donošenje informiranih odluka.
+Način provjere | Administrator može generirati izvještaj koji sadrži informacije o broju putnika koji su koristili određenu autobusnu liniju tijekom određenog razdoblja. Izvještaj će biti točan I trenutan.
+Prioritet | 1
+Izvor/Porijeklo | Ključni zahtjev tijekom analize potreba administratora I naručitelja zahtjeva.
+
+Identifikator | FZ-4
+-|-
+Zahtjev | Sustav će omogućiti grafički prikaz prosječnog vremena dolaska na određenu stanicu tijekom dana za posljednih 30 dana.
+Obrazloženje | Ovaj zahtjev je ključan kako bi putnici mogli planirati svoje putovanje na temelju prosječnih vremena dolaska autobus ana određene stanice.
+Način provjere | Korisnik može pregledati grafički prikaz koji prikazuje prosječno vrijeme dolaska autobusa na određenu stanicu za svaki sat tijekom dana.
+Prioritet | 2
+Izvor/Porijeklo | Korisnički zahtjev.
+
+Identifikator | FZ-5
+-|-
+Zahtjev | Sustav će omogućiti zaposlenicima definiranje novih vozila u voznom parku I ažuriranje informacija o postojećim vozilima.
+Obrazloženje | Ovaj zahtjev omogućuje osoblju zaduženom za vozni park da ažurira informacije o vozilima, uključujući dodavanje novih vozila ili izmjenu podataka o postojećim. To je bitno za održavanje ažurnih informacija o dostupnim vozilima I njihovom stanju.
+Način provjere | Zaposlenik može uspješno dodati novo vozilo u sustav Ili ažurirati informacije o postojećem vozilu, pri čemu će promjene biti vidljive na korisničkom sučelju.
+Prioritet | 3
+Izvor/Porijeklo | Zahtjev je indetificiran tijekom radionice s osobljem koje je zaduženo za vozni park.
+
+Identifikator | FZ-6
+-|-
+Zahtjev | Sustav će omogućiti upraviteljima sustava dodavanje I uređivanje informacija o autobusnim stanicama, uključujući njihovu lokaciju I naziv.
+Obrazloženje | Ovaj zahtjev je ključan kako bi upravitelji sustava mogli održavati ažurne informacije o autobusnim stanicama , uključujući njihovu lokaciju I naziv. To je bitno za pružanje točnih informacija putnicima I ispravno funkcioniranje sustava rute.
+Način provjere | Upravitelj sustava može dodati novu autobusnu stanicu u sustav ili ažurirati informacije o postojećoj autobusnoj stanici, pri ćemu će promjene biti vidljive na korisničkom sučelju.
+Prioritet | -
+Izvor/Porijeklo | -
+
+Identifikator | FZ-2
+-|-
+Zahtjev | -
 Obrazloženje | -
 Način provjere | -
 Prioritet | -
 Izvor/Porijeklo | -
+
+Identifikator | FZ-2
+-|-
+Zahtjev | -
+Obrazloženje | -
+Način provjere | -
+Prioritet | -
+Izvor/Porijeklo | -
+
+Identifikator | FZ-2
+-|-
+Zahtjev | -
+Obrazloženje | -
+Način provjere | -
+Prioritet | -
+Izvor/Porijeklo | -
+
 
 
 
