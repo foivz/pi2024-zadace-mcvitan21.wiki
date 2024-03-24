@@ -83,6 +83,18 @@ Osim prethodno navedenih dijelova, postoje i drugi bitni aspekti problemske dome
 
 Ovi aspekti su važni za uspješan razvoj, implementaciju i održavanje softverskog rješenja te ih je stoga potrebno uzeti u obzir tijekom cijelog procesa razvoja.
 
+# 3. Funkcionalni zahtjevi
+
+Identifikator | FZ-1
+-|-
+Zahtjev | Sustav će omogućiti prikaz svih autobusnih linija I njihovih voznih redova.
+Obrazloženje | Ovaj zahtjev je potreban kako bi putnici imali pristup informacijama o dostupnim autobusnim linijama I voznim redovima, što će im olakšati planiranje putovanja I poboljšati korisničko iskustvo.
+Način provjere | Korisnik može pregledati sve autobusne linije i vožnje na korisničkom sučelju, pri ćemu će biti prikazane sve dostupne linije I pripadajući vozni redovi.
+Prioritet | 1
+Izvor/Porijeklo | Korisnički zahtjev
+
+
+
 
 
 
