@@ -26,7 +26,7 @@ U SRS-u se referenciraju sljedeći dokumenti, web stranice, standardi i druge sp
 ## 1.5. Struktura dokumenta
 U daljnjem dokumentu će se nalaziti općeniti opis softverskog rješenja te će biti opisana sama perspektiva proizvoda I koje funkcije proizvod sadrži. Također će biti opisane karakteristike korisnika, ograničenja, pretpostavke I ovisnosti te ostalo.
 # 2. Općeniti opis
-## Perspektiva proizvoda
+## 2.1. Perspektiva proizvoda
 Softversko rješenje "eBus" predstavlja integralni dio infrastrukture Gradskih autobusa Varaždin, čime postaje ključni podsustav u širem kontekstu prijevoznog sustava grada. Nije potpuno neovisno i samostalno, već je integrirano s većim sustavom javnog prijevoza.U odnosu na cjelokupni sustav javnog prijevoza, zahtjevi "eBus" softverskog rješenja moraju biti u skladu s općim zahtjevima i ciljevima prijevoznog sustava. To uključuje osiguravanje točnog voznog reda, precizne lokacije vozila u stvarnom vremenu te pružanje informacija putnicima o raspoloživim linijama i stanicama. Kao vanjski sustavi i softveri koji će biti korišteni u "eBus" rješenju, možemo navesti:
 1. Baza podataka: Koristit će se za pohranu informacija o voznom parku, linijama, voznom redu i ostalim relevantnim podacima.
 2. Operacijski sustav: Softversko rješenje će biti implementirano na odgovarajućem operativnom sustavu, npr. Windows, Linux ili iOS.
@@ -36,14 +36,14 @@ U slučaju da softversko rješenje direktno koristi hardver i komunikacijske teh
 Jasno definirana sučelja između "eBus" softverskog rješenja i ostalih povezanih sustava ključna su za integraciju i funkcionalnost cjelokupnog prijevoznog sustava.
 ## 2.2. Funkcije proizvoda
 Glavne funkcije koje softversko rješenje "eBus" treba sadržavati su:
-* Softversko rješenje "eBus" treba omogućiti korisnicima pregled svih autobusnih linija i njihovih voznih redova na korisničkom sučelju.
-* Vozači moraju moći unijeti informacije o polasku i dolasku na autobusnim stanicama putem mobilne aplikacije.
-* Administratori sustava trebaju imati mogućnost generiranja izvještaja o broju putnika koji su koristili određenu autobusnu liniju tijekom određenog razdoblja.
-* Sustav treba pružiti grafički prikaz prosječnog vremena dolaska autobusa na određenu stanicu tijekom dana za posljednjih 30 dana.
-* Zaposlenici trebaju moći definirati nova vozila u voznom parku i ažurirati informacije o postojećim vozilima.
-* Upravitelji sustava moraju imati mogućnost dodavanja i uređivanja informacija o autobusnim stanicama, uključujući njihovu lokaciju i naziv.
-* Osoblje zaduženo za operativne procese treba moći definirati nove rute i linije autobusa te ažurirati postojeće.
-* Korisnici sa administratorskim ovlastima trebaju imati mogućnost definiranja vozni red za svaku od linija.
+* Prikaz dohvaćenih podataka
+* Unos podataka
+* Izrada izvještaja
+* Prikaz statističkih podataka
+* Definiranje vozila
+* Definiranje autobusnih stanica
+* Definiranje voznih linija
+* Definiranje voznog reda
 
 
 
