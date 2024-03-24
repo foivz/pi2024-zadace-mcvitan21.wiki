@@ -93,6 +93,13 @@ Način provjere | Korisnik može pregledati sve autobusne linije i vožnje na ko
 Prioritet | 1
 Izvor/Porijeklo | Korisnički zahtjev
 
+Identifikator | -
+-|-
+Obrazloženje | -
+Način provjere | -
+Prioritet | -
+Izvor/Porijeklo | -
+
 
 
 
