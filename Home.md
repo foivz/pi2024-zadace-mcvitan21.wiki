@@ -130,32 +130,25 @@ Identifikator | FZ-6
 Zahtjev | Sustav će omogućiti upraviteljima sustava dodavanje I uređivanje informacija o autobusnim stanicama, uključujući njihovu lokaciju I naziv.
 Obrazloženje | Ovaj zahtjev je ključan kako bi upravitelji sustava mogli održavati ažurne informacije o autobusnim stanicama , uključujući njihovu lokaciju I naziv. To je bitno za pružanje točnih informacija putnicima I ispravno funkcioniranje sustava rute.
 Način provjere | Upravitelj sustava može dodati novu autobusnu stanicu u sustav ili ažurirati informacije o postojećoj autobusnoj stanici, pri ćemu će promjene biti vidljive na korisničkom sučelju.
-Prioritet | -
-Izvor/Porijeklo | -
+Prioritet | 2
+Izvor/Porijeklo | Zahtjev upravitelja sustava kako bi bila osigurana točnost podataka.
 
-Identifikator | FZ-2
+Identifikator | FZ-7
 -|-
-Zahtjev | -
-Obrazloženje | -
-Način provjere | -
-Prioritet | -
-Izvor/Porijeklo | -
+Zahtjev | Sustav će omogućiti osoblju zaduženom za operativne procese definiranje novih ruta I linija autobusa te ažuriranje postojećih.
+Obrazloženje | Ovaj zahtjev omogućava osoblju zaduženom za operativne procese da prilagodi mrežu autobusnih linija prema potrebama korisnika I promjenama u zahtjevima prijevoza. To je bitno za prilagodbu sustava promjenama u potražnji I osiguravanje učinkovitog prijevoza.
+Način provjere | Osoblje zaduženo za operativne procese može uspješno dodati novu rutu ili liniju autobusa u sustav ili ažurirati informacije o postojećoj ruti ili liniji, pri čemu će promjene biti vidljive na korisničkom sučelju.
+Prioritet | 3
+Izvor/Porijeklo | Zahtjev osoblja zaduženog za operativne procese.
 
-Identifikator | FZ-2
+Identifikator | FZ-8
 -|-
-Zahtjev | -
-Obrazloženje | -
-Način provjere | -
-Prioritet | -
-Izvor/Porijeklo | -
+Zahtjev | Sustav će omogućiti korisnicima s administratorskim ovlastima definiranje voznog reda za svaku od linija.
+Obrazloženje | Ovaj zahtjev omogućava korisnicima s administratorskim ovlastima da prilagode vozne redove prema potrebama putnika I promjenama u zahtjevima prijevoza. To je bitno za osiguranje točnih informacija o vermenima polazaka I dolazaka te olakšava planiranje putovanja putnicima.
+Način provjere | Korisnik s administratorskim ovlastima može uspješno dodati  ili ažurirati vozni red za određenu liniju autobusa, pri čemu će promjene biti vidljive na korisničkom sučelju.
+Prioritet | 2
+Izvor/Porijeklo | Administratorski zahtjev kako bi se osiguralo ažuriranje i prilagodba voznih redova.
 
-Identifikator | FZ-2
--|-
-Zahtjev | -
-Obrazloženje | -
-Način provjere | -
-Prioritet | -
-Izvor/Porijeklo | -
 
 
 
